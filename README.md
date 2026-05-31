@@ -71,3 +71,5 @@ export default defineConfig([
   },
 ])
 ```
+
+APP deployed via Vercel
